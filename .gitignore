@@ -1,0 +1,11 @@
+exemple
+*.exe
+*.o
+*.out
+core
+core.*
+__pycache__/
+.DS_Store
+.vscode/
+.idea/
+.env
