@@ -1,0 +1,83 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Mehdi Zermani — Portfolio informatique</title>
+<meta name="description" content="Découvrez EIPR, projet scientifique et technique mené en partenariat avec le Beef Grill d’Alfortville, et cinq projets en C avec des démos interactives.">
+<meta name="theme-color" content="#03040d">
+<link rel="icon" href="assets/mz.svg">
+<link rel="preload" href="assets/SpaceGrotesk_700Bold.woff" as="font" type="font/woff" crossorigin>
+<link rel="stylesheet" href="style.css?v=2">
+<script defer src="projets.js"></script><script defer src="lab.js?v=2"></script>
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true" xmlns="http://www.w3.org/2000/svg">
+<defs>
+<symbol id="github" viewBox="0 0 24 24"><path stroke="none" fill="currentColor" d="M12 .7a11.6 11.6 0 0 0-3.66 22.61c.58.11.79-.25.79-.55v-2.17c-3.23.7-3.91-1.36-3.91-1.36-.53-1.34-1.29-1.7-1.29-1.7-1.06-.72.08-.71.08-.71 1.16.08 1.78 1.2 1.78 1.2 1.03 1.78 2.71 1.27 3.38.98.11-.75.41-1.27.74-1.56-2.58-.29-5.29-1.29-5.29-5.73 0-1.27.45-2.3 1.2-3.12-.12-.29-.52-1.47.11-3.07 0 0 .98-.31 3.19 1.19a11.2 11.2 0 0 1 5.81 0c2.21-1.5 3.18-1.19 3.18-1.19.64 1.6.24 2.78.12 3.07.74.82 1.2 1.85 1.2 3.12 0 4.45-2.72 5.43-5.31 5.72.42.36.79 1.07.79 2.16v3.17c0 .31.21.67.8.55A11.6 11.6 0 0 0 12 .7Z"/></symbol>
+<symbol id="term" viewBox="0 0 24 24"><path d="m4 6 6 6-6 6m9 0h7"/></symbol>
+<symbol id="folder" viewBox="0 0 24 24"><path d="M2 18V6a2 2 0 0 1 2-2h6l3 3h7a2 2 0 0 1 2 2v9a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2ZM2 10h20"/></symbol>
+<symbol id="sun" viewBox="0 0 24 24"><circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M2 12h2m16 0h2M4.93 4.93l1.42 1.42m11.3 11.3 1.42 1.42M4.93 19.07l1.42-1.42m11.3-11.3 1.42-1.42"/></symbol>
+<symbol id="moon" viewBox="0 0 24 24"><path d="M21 13A9 9 0 0 1 11 3a9 9 0 1 0 10 10Z"/></symbol>
+<symbol id="cross" viewBox="0 0 24 24"><path d="m6 6 12 12M6 18 18 6"/></symbol>
+<symbol id="plus" viewBox="0 0 24 24"><path d="M12 5v14M5 12h14"/></symbol>
+<symbol id="code" viewBox="0 0 24 24"><path d="m7 7-5 5 5 5m10-10 5 5-5 5M14 4l-4 16"/></symbol>
+<symbol id="stack" viewBox="0 0 24 24"><path d="m2 8 10-5 10 5-10 5zM2 12l10 5 10-5M2 16l10 5 10-5"/></symbol>
+<symbol id="net" viewBox="0 0 24 24"><rect x="9" y="2" width="6" height="6" rx="1"/><rect x="2" y="16" width="6" height="6" rx="1"/><rect x="16" y="16" width="6" height="6" rx="1"/><path d="M12 8v4M5 16v-4h14v4"/></symbol>
+</defs></svg>
+<header><div class="wrap bar">
+<a href="#accueil" class="brand" aria-label="Mehdi Zermani, accueil"><img src="assets/mz.svg" width="61" height="34" alt="MZ"></a>
+<nav id="nav" aria-label="Navigation principale"><a href="#accueil" aria-current="location">Accueil</a><a href="#projets">Projets</a><a href="#competences">Compétences</a><a href="#parcours">Parcours</a></nav>
+<div class="tools"><button id="theme" class="icon" aria-label="Activer le thème clair"><svg><use href="#sun"/></svg></button><a class="btn mini" target="_blank" rel="noopener" href="https://github.com/mehpro94"><svg><use href="#github"/></svg>GitHub</a>
+<button id="menu" class="icon" aria-expanded="false" aria-label="Menu" aria-controls="nav"><svg viewBox="0 0 24 24"><path d="M3 7h18M3 17h18"/></svg></button></div></div></header>
+<main>
+<section id="accueil"><div class="wrap hero">
+<div class="intro">
+<p class="introline"><span aria-hidden="true">//</span> Étudiant en informatique</p>
+<h1>Mehdi<br><span>Zermani</span><i aria-hidden="true"></i></h1>
+<p class="bio">En <strong>BTS SIO option SISR</strong>, j’explore les systèmes et les réseaux. À l’ESIEA, j’ai programmé en C et développé EIPR en équipe pour la réservation et la commande en ligne.</p>
+<div class="actions"><a href="#projets" class="btn primary"><svg><use href="#folder"/></svg>Voir mes projets</a><button class="btn openTerminal" aria-haspopup="dialog"><svg><use href="#term"/></svg>Ouvrir le terminal</button></div>
+</div>
+<button class="machine openTerminal" aria-label="Ouvrir le terminal interactif" aria-haspopup="dialog"><img src="assets/terminal.webp" alt="" width="1536" height="1024" fetchpriority="high"></button>
+</div></section>
+<section class="wrap section" id="projets">
+<div class="heading"><h2>Mes projets<span>.</span></h2>
+<div class="filters" role="group" aria-label="Filtrer les projets"><button aria-pressed="true" data-filter="all">Tous</button><button aria-pressed="false" data-filter="pst">PST · 2e année</button><button aria-pressed="false" data-filter="s1">Semestre 1</button><button aria-pressed="false" data-filter="inter">Intersemestre</button><button aria-pressed="false" data-filter="s2">Semestre 2</button></div></div>
+<div class="grid" id="cards">
+<button class="card pst" id="eipr" data-period="pst" data-open="eipr" aria-haspopup="dialog">
+<span class="pitch">
+<small>ESIEA · 2e année de prépa intégrée · 2025 – 2026</small>
+<strong>EIPR</strong>
+<span class="fullname">Écosystème Intelligent pour les Restaurateurs</span>
+<span>Réserver une table sur plan, commander à emporter et suivre la préparation côté restaurant.</span>
+<span>Nous avons réalisé ce projet scientifique et technique à quatre, en partenariat avec le Beef Grill d’Alfortville et avec l’aide de Google AI Studio.</span>
+<b>React · TypeScript · Firebase</b>
+<span class="btn primary">Tester le plan de salle</span>
+</span>
+<span class="scene" aria-hidden="true"><span class="mock">
+<span class="mockbar"><b>Beef Grill</b><span>19 h 30</span></span>
+<span class="seats"><i>1</i><i>2</i><i>3</i><i>4</i><i>6</i><i>8</i><i>5</i><i>7</i><i>9</i></span></span>
+<span class="ticket"><b>✓</b> Table 5 · 4 places</span></span></button></div>
+
+</section>
+<section id="competences" class="section wrap"><h2>Compétences<span>.</span></h2>
+<div class="skills">
+<article><svg><use href="#code"/></svg><h3>Programmation et données</h3><p>Je programme en C et en Python et j’utilise SQL. En C, j’ai représenté de grands nombres à l’aide de tableaux de bits et de pointeurs.</p><button class="proof" data-open="bigbinary">Explorer BigBinary</button></article>
+<article><svg><use href="#stack"/></svg><h3>Algorithmique</h3><p>J’utilise la récursivité dans le tri fusion et des boucles imbriquées pour rechercher des produits palindromes sans tester deux fois les mêmes facteurs.</p><button class="proof" data-open="potoos">Explorer Potoos</button></article>
+<article><svg><use href="#net"/></svg><h3>Systèmes et réseaux</h3><p>En BTS SIO, je me spécialise dans l’administration des systèmes et les infrastructures réseau. Sur le projet EIPR, j’ai aussi travaillé en équipe sur une interface React reliée à Firestore.</p><button class="proof" data-open="eipr">Explorer EIPR</button></article>
+</div></section>
+<section id="parcours" class="section wrap journey"><div><h2>Mon parcours<span>.</span></h2><p>De la prépa intégrée à l’ESIEA à ma spécialisation en systèmes et réseaux.</p></div>
+<ol>
+<li><small>En cours</small><h3>BTS SIO · option SISR</h3><p>Première année en solutions d’infrastructure, systèmes et réseaux.</p></li>
+<li><small>2025 – 2026</small><h3>ESIEA Paris · Deuxième année suivie</h3><p>EIPR, projet scientifique et technique en partenariat avec le Beef Grill d’Alfortville. Algorithmique avancée, graphes et robotique.</p><button class="proof" data-open="eipr">Découvrir EIPR</button></li>
+<li><small>2023 – 2025</small><h3>ESIEA Paris · Première année validée</h3><p>Programmation en C, mathématiques, électronique et projets en équipe.</p></li>
+</ol></section>
+</main>
+<footer><div class="wrap"><a class="brand" href="#accueil" aria-label="Retour en haut"><img src="assets/mz.svg" alt="" width="44" height="25"></a><b>Mehdi Zermani</b><a class="textlink" target="_blank" rel="noopener" href="https://www.linkedin.com/in/mehdizermani">LinkedIn</a><a class="textlink" target="_blank" rel="noopener" href="https://github.com/mehpro94"><svg><use href="#github"/></svg>mehpro94</a></div></footer>
+<dialog id="project" aria-labelledby="titre"><div class="dialogbar"><small id="cat"></small><button aria-label="Fermer" class="icon close"><svg><use href="#cross"/></svg></button></div>
+<div class="inside"><h2 id="titre"></h2><p id="detail"></p>
+<div class="views"><button data-view="demo" aria-pressed="true">Démo</button><button data-view="files" aria-pressed="false">Code C</button><a id="repo" class="textlink" target="_blank" rel="noopener"><svg><use href="#github"/></svg>GitHub</a></div>
+<div id="demo"></div><div id="files" hidden></div></div></dialog>
+<dialog id="shell" aria-labelledby="terminalTitle"><div class="dialogbar"><b id="terminalTitle"><svg><use href="#term"/></svg>mehdi@portfolio</b><button aria-label="Fermer" class="icon close"><svg><use href="#cross"/></svg></button></div>
+<div class="inside"><div id="log" role="log" aria-live="polite"></div><form id="console"><label for="entry">mehdi:~$</label><input id="entry" autocomplete="off" spellcheck="false" autocapitalize="off" aria-label="Commande du terminal" autofocus maxlength="60"></form><div id="commands"></div></div></dialog>
+</body></html>
